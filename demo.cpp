@@ -1,4 +1,4 @@
-#include<bits/std>
+#include<bits/stdc++.h>
 using namespace std;
 struct Borrower {
     int id;
@@ -11,29 +11,11 @@ struct Loan {
     int borrowerId;
     double principal;
     double rate;
-    int tenure;
+    int time;
     string status = "Submitted";
     vector<double> schedule;
     vector<double> paid;
 };
 
-vector<Borrower> borrowers;
-vector<Loan> loans;
 
-int nextBorrowerId = 1;
-int nextLoanId = 1;
-
-Borrower* findBorrower(int id) {
-    for (Borrower& borrower : borrowers) {
-        if (borrower.id == id) return &borrower;
-    }
-    return nullptr;
-}
-
-Loan* findLoan(int id) {
-    for (Loan& loan : loans) {
-        if (loan.id == id) return &loan;
-    }
-    return nullptr;
-}
 
